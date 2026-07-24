@@ -1,4 +1,4 @@
-# DEVELOP
+# DEVELOPMENT
 
 ## how to build
 - yarn dev
